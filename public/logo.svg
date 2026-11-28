@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" fill="none">
+  <!-- Brand Icon Badge -->
+  <g transform="translate(5, 5)">
+    <!-- Hexagonal shield container -->
+    <polygon points="50,2 96,26 96,74 50,98 4,74 4,26" fill="#1C1917" stroke="#F59E0B" stroke-width="3.5"/>
+    <!-- Excavator Arm & Bucket Graphic -->
+    <path d="M28 66 L72 66 L64 74 L24 74 Z" fill="#F59E0B"/>
+    <path d="M30 60 L45 34 L56 34 L62 42 L74 42 L78 50 L38 60 Z" fill="#FBBF24"/>
+    <circle cx="36" cy="60" r="4.5" fill="#1C1917" stroke="#F59E0B" stroke-width="2"/>
+    <circle cx="62" cy="42" r="3.5" fill="#1C1917" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M74 42 L84 28 L89 33 L80 47 Z" fill="#F59E0B"/>
+    <!-- Teeth -->
+    <polygon points="84,28 88,24 90,30" fill="#D97706"/>
+    <polygon points="87,32 91,28 93,34" fill="#D97706"/>
+    <!-- Trench cut lines -->
+    <line x1="18" y1="82" x2="82" y2="82" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="120" y="44" font-family="'Oswald', sans-serif" font-weight="700" font-size="34" letter-spacing="1.5" fill="#FFFFFF">ULTIMATE</text>
+  <text x="260" y="44" font-family="'Oswald', sans-serif" font-weight="700" font-size="34" letter-spacing="1.5" fill="#F59E0B">LAND SOLUTIONS</text>
+  
+  <rect x="120" y="56" width="380" height="2" fill="#44403C"/>
+  <rect x="120" y="56" width="90" height="2" fill="#F59E0B"/>
+  
+  <text x="120" y="78" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" letter-spacing="2.5" fill="#E2E8F0">SMITHFIELD EXCAVATION &amp; DEMOLITION</text>
+  <text x="120" y="94" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="10.5" letter-spacing="1.2" fill="#A8A29E">JOHNSTON COUNTY, NC • LICENSED &amp; FULLY INSURED</text>
+</svg>
