@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="heroSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c0a09" />
+      <stop offset="45%" stop-color="#1c1917" />
+      <stop offset="85%" stop-color="#2e1a0b" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0c0a09" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- Background Sunset Sky -->
+  <rect width="1600" height="900" fill="url(#heroSky)" />
+  <rect width="1600" height="900" fill="url(#sunGlow)" />
+
+  <!-- Topographic Contour Elevation Grid -->
+  <g stroke="#f59e0b" stroke-opacity="0.12" stroke-width="1.5" fill="none">
+    <path d="M0 450 Q400 380 800 440 T1600 420" />
+    <path d="M0 500 Q400 430 800 490 T1600 470" />
+    <path d="M0 550 Q400 480 800 540 T1600 520" />
+    <path d="M0 600 Q400 530 800 590 T1600 570" />
+    <path d="M0 650 Q400 580 800 640 T1600 620" />
+  </g>
+
+  <!-- Distant Pine Tree Ridge -->
+  <path d="M0 620 Q200 580 400 600 T800 590 T1200 610 T1600 600 L1600 900 L0 900 Z" fill="#141210" opacity="0.95"/>
+
+  <!-- Massive Earthwork Foreground Ridge -->
+  <path d="M0 700 Q450 630 900 690 T1600 660 L1600 900 L0 900 Z" fill="#1c1917"/>
+
+  <!-- Excavator & Dozer Heavy Equipment Silhouettes on Horizon -->
+  <g transform="translate(1050, 520)" fill="#f59e0b" opacity="0.8">
+    <!-- Excavator Silhouette -->
+    <rect x="80" y="80" width="160" height="35" rx="10" fill="#f59e0b"/>
+    <path d="M100 80 L110 30 L190 30 L200 80 Z" fill="#f59e0b"/>
+    <path d="M140 50 L190 -20 L270 30 L250 80 Z" stroke="#f59e0b" stroke-width="10"/>
+    <polygon points="270,30 310,40 290,70" fill="#fbbf24"/>
+  </g>
+
+  <g transform="translate(250, 570)" fill="#d97706" opacity="0.7">
+    <!-- Dozer Silhouette -->
+    <rect x="60" y="70" width="140" height="30" rx="8" fill="#d97706"/>
+    <path d="M80 70 L100 30 L170 30 L190 70 Z" fill="#d97706"/>
+    <polygon points="40,95 20,40 50,45 60,95" fill="#f59e0b"/>
+  </g>
+
+  <!-- Laser Level Line across Horizon -->
+  <line x1="0" y1="670" x2="1600" y2="670" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="12 6"/>
+</svg>

@@ -46,7 +46,7 @@ export const SERVICES = [
       "Onsite organic mulching or debris haul-off",
       "Acreage clearing for residential subdivisions & commercial plots"
     ],
-    image: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/lot-clearing.svg",
     badge: "Acreage & Raw Land"
   },
   {
@@ -60,7 +60,7 @@ export const SERVICES = [
       "Sub-base proof rolling & high-compaction density testing",
       "Slab preparation, driveway grading & drainage swales"
     ],
-    image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/pad-grading.svg",
     badge: "Structural Earthwork"
   },
   {
@@ -74,7 +74,7 @@ export const SERVICES = [
       "Clay core lining & leak prevention compaction",
       "Bank slope stabilization, rip-rap placement & spillways"
     ],
-    image: "https://images.unsplash.com/photo-1541888946425-d0fbb186156a?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/pond-excavation.svg",
     badge: "Water & Retention"
   },
   {
@@ -88,7 +88,7 @@ export const SERVICES = [
       "Environmentally compliant sorting & offsite haul-away",
       "Post-demolition rough grading for immediate new construction"
     ],
-    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/demolition.svg",
     badge: "Safe Tear-Down"
   }
 ];
@@ -105,7 +105,7 @@ export const FLEET = [
       "Deep dig reach up to 22+ ft for retention ponds"
     ],
     idealFor: "Deep trenching, massive stump removal, pond digging, and structural demolition.",
-    image: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1000&q=80"
+    image: "/images/excavator.svg"
   },
   {
     category: "Bulldozers",
@@ -118,7 +118,7 @@ export const FLEET = [
       "Hydrostatic transmission for continuous ground engagement"
     ],
     idealFor: "Mass soil displacement, commercial building pad cut-and-fill, road grading.",
-    image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1000&q=80"
+    image: "/images/bulldozer.svg"
   },
   {
     category: "Skid Steers & Track Loaders",
@@ -131,7 +131,7 @@ export const FLEET = [
       "Rubber track undercarriage protecting adjacent asphalt"
     ],
     idealFor: "Underbrush clearing, residential foundation backfill, site cleanup, utility trench backfills.",
-    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80"
+    image: "/images/skid-steer.svg"
   },
   {
     category: "Dump Trucks",
@@ -144,7 +144,7 @@ export const FLEET = [
       "Fully tarped and compliant highway transport"
     ],
     idealFor: "Mass soil export, structural fill import, concrete demolition disposal, aggregate hauling.",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1000&q=80"
+    image: "/images/dump-truck.svg"
   }
 ];
 
@@ -163,7 +163,7 @@ export const CASE_STUDIES = [
       "Half-acre retention basin shaped with 3:1 stable bank slope",
       "100% first-run nuclear gauge compaction test pass (98% Standard Proctor)"
     ],
-    image: "https://images.unsplash.com/photo-1541888946425-d0fbb186156a?auto=format&fit=crop&w=1200&q=80"
+    image: "/images/pad-grading.svg"
   },
   {
     id: "clayton-residential-acreage",
@@ -179,7 +179,7 @@ export const CASE_STUDIES = [
       "Sub-base graded and rolled with ABC stone base installed",
       "Zero equipment downtime; zero contractor safety incidents"
     ],
-    image: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1200&q=80"
+    image: "/images/lot-clearing.svg"
   }
 ];
 

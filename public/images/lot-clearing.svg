@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="clearSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141210" />
+      <stop offset="60%" stop-color="#231e1a" />
+      <stop offset="100%" stop-color="#44403c" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#clearSky)" />
+
+  <!-- Dense Johnston County Pine Forest (Before clearing backdrop) -->
+  <g fill="#1c1917" opacity="0.6">
+    <polygon points="40,320 60,180 80,320" />
+    <polygon points="70,320 90,160 110,320" />
+    <polygon points="100,320 120,190 140,320" />
+    <polygon points="130,320 150,150 170,320" />
+    <polygon points="160,320 180,200 200,320" />
+    <polygon points="190,320 210,170 230,320" />
+    <polygon points="220,320 240,160 260,320" />
+    <polygon points="250,320 270,190 290,320" />
+  </g>
+
+  <!-- Cleared Acreage Dirt Foreground -->
+  <path d="M0 340 Q300 310 800 340 L800 500 L0 500 Z" fill="#78350f" fill-opacity="0.9"/>
+  <path d="M0 380 Q400 350 800 390 L800 500 L0 500 Z" fill="#451a03"/>
+
+  <!-- Grubbed Stumps and Mulched Wood Piles -->
+  <ellipse cx="250" cy="380" rx="40" ry="15" fill="#292524" />
+  <ellipse cx="250" cy="378" rx="25" ry="8" fill="#f59e0b" fill-opacity="0.3"/>
+  <ellipse cx="650" cy="390" rx="60" ry="20" fill="#292524" />
+
+  <!-- Forestry Mulcher & Excavator Silhouette clearing trees -->
+  <g transform="translate(380, 210)">
+    <rect x="50" y="100" width="140" height="30" rx="15" fill="#0c0a09" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M70 100 L80 50 L160 50 L170 100 Z" fill="#f59e0b"/>
+    <path d="M120 70 L200 10 L230 40 L160 80 Z" fill="#b45309"/>
+    <!-- Root rake / thumb grabbing timber trunk -->
+    <path d="M225 35 L260 70 L240 85 Z" fill="#0c0a09" stroke="#f59e0b" stroke-width="2"/>
+    <rect x="235" y="60" width="15" height="70" rx="4" transform="rotate(-30 235 60)" fill="#78350f" stroke="#451a03" stroke-width="2"/>
+  </g>
+
+  <!-- Badge -->
+  <g transform="translate(40, 40)">
+    <rect width="260" height="50" rx="8" fill="#0c0a09" fill-opacity="0.85" stroke="#f59e0b" stroke-width="2"/>
+    <text x="16" y="24" fill="#fbbf24" font-family="'Oswald', sans-serif" font-weight="700" font-size="14" letter-spacing="1">LOT CLEARING &amp; GRUBBING</text>
+    <text x="16" y="40" fill="#a8a29e" font-family="sans-serif" font-weight="600" font-size="11">ACREAGE • ROOT RAKING • UNDERBRUSH</text>
+  </g>
+</svg>

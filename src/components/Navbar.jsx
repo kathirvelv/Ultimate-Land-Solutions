@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { NavLink, Link, useLocation } from 'react-router-dom';
-import { Phone, MapPin, Clock, ShieldCheck, Menu, X, ArrowRight, HardHat, FileText } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
+import { Phone, MapPin, Clock, ShieldCheck, Menu, X, ArrowRight, FileText } from 'lucide-react';
 import Logo from './Logo';
 import { COMPANY_INFO } from '../data/content';
 
@@ -27,12 +27,12 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Focused, high-impact desktop links (avoids duplicate "Request Bid" text link)
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Services & Fleet', path: '/services' },
     { name: 'Case Studies', path: '/services#case-studies' },
-    { name: 'Why General Contractors', path: '/#why-choose-us' },
-    { name: 'Request Bid', path: '/request-bid' },
+    { name: 'Why Choose Us', path: '/#why-choose-us' },
   ];
 
   const isLinkActive = (path) => {
@@ -48,9 +48,9 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full transition-all duration-300">
       {/* Top Utility Announcement Ribbon */}
       <div className="bg-stone-950 border-b border-stone-800 text-stone-300 text-xs py-2 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 sm:gap-2 text-center sm:text-left">
           {/* Left: Location & Hours */}
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-[11px] sm:text-xs">
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 sm:gap-4 text-[11px] sm:text-xs">
             <span className="inline-flex items-center gap-1.5 text-stone-300">
               <MapPin className="w-3.5 h-3.5 text-brand-500 flex-shrink-0" />
               <span>Smithfield, NC • Serving Johnston County</span>
@@ -71,9 +71,9 @@ export default function Navbar() {
             <span className="text-stone-700">|</span>
             <a 
               href={`tel:${COMPANY_INFO.phoneRaw}`}
-              className="inline-flex items-center gap-1.5 font-bold text-brand-400 hover:text-brand-300 transition-colors"
+              className="inline-flex items-center gap-1 font-bold text-brand-400 hover:text-brand-300 transition-colors"
             >
-              <Phone className="w-3.5 h-3.5 animate-pulse text-brand-500" />
+              <Phone className="w-3 h-3 text-brand-500" />
               <span>Dispatch: {COMPANY_INFO.phone}</span>
             </a>
           </div>
@@ -84,13 +84,13 @@ export default function Navbar() {
       <nav 
         className={`w-full transition-all duration-200 border-b ${
           scrolled 
-            ? 'bg-stone-900/95 backdrop-blur-md border-stone-800 shadow-xl py-3' 
-            : 'bg-stone-900/90 backdrop-blur-sm border-stone-800/80 py-3.5'
+            ? 'bg-stone-900/95 backdrop-blur-md border-stone-800 shadow-xl py-2.5 sm:py-3' 
+            : 'bg-stone-900/90 backdrop-blur-sm border-stone-800/80 py-3 sm:py-3.5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-4">
-            {/* Logo */}
+            {/* Logo - Never Truncates */}
             <div className="flex-shrink-0">
               <Logo />
             </div>
@@ -103,7 +103,7 @@ export default function Navbar() {
                   <Link
                     key={link.name}
                     to={link.path}
-                    className={`px-3.5 py-2 text-sm font-semibold rounded-md transition-all duration-200 relative ${
+                    className={`px-3 py-2 text-xs xl:text-sm font-semibold rounded-md whitespace-nowrap transition-all duration-200 relative ${
                       active
                         ? 'text-white bg-stone-800/90 shadow-inner'
                         : 'text-stone-300 hover:text-white hover:bg-stone-800/60'
@@ -111,7 +111,7 @@ export default function Navbar() {
                   >
                     {link.name}
                     {active && (
-                      <span className="absolute bottom-0 left-3 right-3 h-0.5 bg-brand-500 rounded-full" />
+                      <span className="absolute bottom-0 left-2 right-2 h-0.5 bg-brand-500 rounded-full" />
                     )}
                   </Link>
                 );
@@ -119,39 +119,32 @@ export default function Navbar() {
             </div>
 
             {/* Right Action Buttons */}
-            <div className="hidden sm:flex items-center gap-3">
+            <div className="hidden lg:flex items-center gap-2.5 xl:gap-3 flex-shrink-0">
               <a
                 href={`tel:${COMPANY_INFO.phoneRaw}`}
-                className="hidden xl:inline-flex items-center gap-2 px-3 py-2 text-xs font-bold text-stone-200 hover:text-brand-400 bg-stone-800/70 hover:bg-stone-800 border border-stone-700/80 rounded-md transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs xl:text-sm font-bold text-stone-200 hover:text-brand-400 bg-stone-800/70 hover:bg-stone-800 border border-stone-700/80 rounded-md whitespace-nowrap transition-colors"
                 title="Call our dispatch office"
               >
-                <Phone className="w-3.5 h-3.5 text-brand-500" />
+                <Phone className="w-3.5 h-3.5 text-brand-500 flex-shrink-0" />
                 <span>{COMPANY_INFO.phone}</span>
               </a>
 
               <Link
                 to="/request-bid"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2 text-xs sm:text-sm font-bold tracking-wide uppercase text-stone-950 bg-brand-500 hover:bg-brand-400 active:scale-95 shadow-md shadow-brand-500/20 rounded-md transition-all duration-150"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-2 text-xs xl:text-sm font-bold tracking-wide uppercase text-stone-950 bg-brand-500 hover:bg-brand-400 active:scale-95 shadow-md shadow-brand-500/20 rounded-md whitespace-nowrap transition-all duration-150"
               >
-                <FileText className="w-4 h-4 text-stone-950" />
+                <FileText className="w-3.5 h-3.5 text-stone-950 flex-shrink-0" />
                 <span>Request Bid</span>
-                <ArrowRight className="w-3.5 h-3.5" />
+                <ArrowRight className="w-3.5 h-3.5 flex-shrink-0" />
               </Link>
             </div>
 
             {/* Mobile Hamburger Toggle Button */}
-            <div className="flex items-center gap-2 lg:hidden">
-              <Link
-                to="/request-bid"
-                className="sm:hidden inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold uppercase text-stone-950 bg-brand-500 rounded-md"
-              >
-                <span>Bid</span>
-              </Link>
-
+            <div className="flex items-center lg:hidden flex-shrink-0">
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2.5 rounded-lg text-stone-300 hover:text-white hover:bg-stone-800 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                className="p-2 rounded-lg text-stone-300 hover:text-white hover:bg-stone-800 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-colors"
                 aria-label="Toggle navigation menu"
                 aria-expanded={mobileMenuOpen}
               >
@@ -169,7 +162,7 @@ export default function Navbar() {
         {mobileMenuOpen && (
           <div className="lg:hidden border-t border-stone-800 bg-stone-950/98 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 animate-fadeIn">
             <div className="flex flex-col space-y-1">
-              {navLinks.map((link) => {
+              {[...navLinks, { name: 'Request Bid', path: '/request-bid' }].map((link) => {
                 const active = isLinkActive(link.path);
                 return (
                   <Link

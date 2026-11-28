@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="ctlSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="60%" stop-color="#292524" />
+      <stop offset="100%" stop-color="#44403c" />
+    </linearGradient>
+    <linearGradient id="ctlGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ctlSky)" />
+  <path d="M0 350 L800 350 L800 500 L0 500 Z" fill="#292524" />
+  
+  <!-- Brush & Root Piles -->
+  <path d="M40 350 Q90 280 140 350 Z" fill="#78350f" fill-opacity="0.8"/>
+  <line x1="60" y1="340" x2="120" y2="300" stroke="#451a03" stroke-width="6" stroke-linecap="round"/>
+  <line x1="80" y1="350" x2="140" y2="320" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Skid Steer / Compact Track Loader (CTL) -->
+  <g transform="translate(240, 160)">
+    <!-- Rubber Track Undercarriage -->
+    <rect x="80" y="150" width="180" height="40" rx="20" fill="#0c0a09" stroke="#44403c" stroke-width="4"/>
+    <circle cx="105" cy="170" r="14" fill="#292524"/>
+    <circle cx="150" cy="170" r="14" fill="#292524"/>
+    <circle cx="195" cy="170" r="14" fill="#292524"/>
+    <circle cx="235" cy="170" r="14" fill="#292524"/>
+
+    <!-- Cab & Chassis -->
+    <path d="M120 150 L140 60 L240 60 L250 150 Z" fill="url(#ctlGold)" stroke="#b45309" stroke-width="3"/>
+    <!-- Mesh Protective Screen & Window -->
+    <rect x="145" y="70" width="60" height="60" rx="6" fill="#1c1917" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="145" y1="90" x2="205" y2="90" stroke="#44403c" stroke-width="1.5"/>
+    <line x1="145" y1="110" x2="205" y2="110" stroke="#44403c" stroke-width="1.5"/>
+    <line x1="165" y1="70" x2="165" y2="130" stroke="#44403c" stroke-width="1.5"/>
+    <line x1="185" y1="70" x2="185" y2="130" stroke="#44403c" stroke-width="1.5"/>
+
+    <!-- Vertical Lift Loader Arms -->
+    <path d="M230 110 L160 50 L60 140" stroke="#b45309" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M230 110 L160 50 L60 140" stroke="#fbbf24" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+    <!-- Heavy-Duty Root Rake Grapple Attachment -->
+    <path d="M60 140 L20 160 L10 190 L50 190 Z" fill="#1c1917" stroke="#f59e0b" stroke-width="3"/>
+    <!-- Grapple Tines -->
+    <line x1="10" y1="190" x2="-10" y2="175" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="15" y1="190" x2="-5" y2="185" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="20" y1="190" x2="0" y2="195" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Clamping Hydraulic Upper Jaw -->
+    <path d="M30 140 L-5 130 L5 160" stroke="#fbbf24" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Spec Badge Overlay -->
+  <g transform="translate(40, 40)">
+    <rect width="280" height="50" rx="8" fill="#0c0a09" fill-opacity="0.85" stroke="#f59e0b" stroke-width="2"/>
+    <text x="16" y="24" fill="#fbbf24" font-family="'Oswald', sans-serif" font-weight="700" font-size="14" letter-spacing="1">COMPACT TRACK LOADER (CTL)</text>
+    <text x="16" y="40" fill="#a8a29e" font-family="sans-serif" font-weight="600" font-size="11">ROOT RAKE GRAPPLE • FORESTRY BUSH HOG</text>
+  </g>
+</svg>

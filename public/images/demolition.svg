@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="demoSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141210" />
+      <stop offset="100%" stop-color="#292524" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#demoSky)" />
+  <path d="M0 360 L800 360 L800 500 L0 500 Z" fill="#1c1917" />
+
+  <!-- Concrete Foundation & Broken Slabs -->
+  <polygon points="60,360 260,360 280,390 40,390" fill="#78716c" stroke="#44403c" stroke-width="2"/>
+  <polygon points="120,340 180,310 220,360" fill="#57534e" stroke="#292524" stroke-width="2"/>
+  <polygon points="200,350 250,320 270,360" fill="#78716c"/>
+  <!-- Rebar exposure -->
+  <line x1="160" y1="325" x2="190" y2="305" stroke="#ef4444" stroke-width="3"/>
+  <line x1="210" y1="335" x2="240" y2="315" stroke="#ef4444" stroke-width="3"/>
+
+  <!-- Hydraulic Breaker / Heavy Demolition Rig -->
+  <g transform="translate(320, 160)">
+    <rect x="80" y="160" width="160" height="35" rx="17" fill="#0c0a09" stroke="#f59e0b" stroke-width="3"/>
+    <path d="M100 160 L120 80 L220 80 L230 160 Z" fill="#f59e0b"/>
+    <!-- Boom with Hydraulic Impact Breaker Chisel -->
+    <path d="M130 100 L50 40 L-20 120" stroke="#b45309" stroke-width="12" fill="none"/>
+    <rect x="-35" y="120" width="30" height="70" rx="4" fill="#1c1917" stroke="#f59e0b" stroke-width="2"/>
+    <polygon points="-30,190 -10,190 -20,220" fill="#e2e8f0" stroke="#78716c" stroke-width="2"/>
+    <!-- Impact dust -->
+    <circle cx="-20" cy="220" r="15" fill="#e2e8f0" fill-opacity="0.3"/>
+  </g>
+
+  <!-- Badge -->
+  <g transform="translate(40, 40)">
+    <rect width="280" height="50" rx="8" fill="#0c0a09" fill-opacity="0.85" stroke="#f59e0b" stroke-width="2"/>
+    <text x="16" y="24" fill="#fbbf24" font-family="'Oswald', sans-serif" font-weight="700" font-size="14" letter-spacing="1">DEMOLITION &amp; SITE PREPARATION</text>
+    <text x="16" y="40" fill="#a8a29e" font-family="sans-serif" font-weight="600" font-size="11">CONCRETE SLABS • HOMES • OUTBUILDINGS</text>
+  </g>
+</svg>

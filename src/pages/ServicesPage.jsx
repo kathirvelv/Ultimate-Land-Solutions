@@ -39,9 +39,9 @@ export default function ServicesPage() {
       <section className="relative py-20 lg:py-28 bg-stone-900 border-b border-stone-800 overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=2000&q=85"
-            alt="Bulldozer and Excavator Site Preparation"
-            className="w-full h-full object-cover object-center"
+            src="/images/hero-bg.svg"
+            alt="Heavy Construction Earthwork and Site Grading Infrastructure"
+            className="w-full h-full object-cover object-center opacity-40"
           />
           <div className="absolute inset-0 bg-stone-950/80" />
         </div>

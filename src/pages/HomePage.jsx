@@ -40,9 +40,9 @@ export default function HomePage() {
         {/* Background Image with Dark Industrial Gradients */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=2000&q=85"
-            alt="Ultimate Land Solutions Heavy Equipment Fleet on Job Site"
-            className="w-full h-full object-cover object-center opacity-30 transform scale-105 transition-transform duration-1000"
+            src="/images/hero-bg.svg"
+            alt="Ultimate Land Solutions Heavy Equipment Earthwork Landscape"
+            className="w-full h-full object-cover object-center opacity-45 transform scale-105 transition-transform duration-1000"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/80 to-stone-950/60" />
           <div className="absolute inset-0 bg-radial-gradient from-transparent via-stone-950/40 to-stone-950" />

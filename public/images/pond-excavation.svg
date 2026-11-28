@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="pondWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#1c1917" />
+  
+  <!-- Excavated Basin Banks (3:1 Slope) -->
+  <polygon points="0,260 800,260 800,500 0,500" fill="#451a03" />
+  <polygon points="80,260 720,260 620,440 180,440" fill="#78350f" />
+  <!-- Water Reservoir Retention Pool -->
+  <polygon points="120,300 680,300 600,430 200,430" fill="url(#pondWater)" stroke="#38bdf8" stroke-width="2" />
+  <!-- Rip-rap Shoreline Stones -->
+  <g fill="#78716c" stroke="#44403c" stroke-width="1.5">
+    <ellipse cx="120" cy="300" rx="14" ry="9" />
+    <ellipse cx="140" cy="302" rx="12" ry="8" />
+    <ellipse cx="160" cy="304" rx="16" ry="10" />
+    <ellipse cx="640" cy="304" rx="15" ry="10" />
+    <ellipse cx="660" cy="302" rx="13" ry="8" />
+    <ellipse cx="680" cy="300" rx="16" ry="11" />
+  </g>
+
+  <!-- Excavator shaping the clay embankment -->
+  <g transform="translate(480, 140)">
+    <rect x="50" y="90" width="120" height="30" rx="15" fill="#0c0a09" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M70 90 L80 40 L150 40 L160 90 Z" fill="#f59e0b"/>
+    <path d="M80 60 L10 10 L-20 60 Z" fill="#b45309"/>
+    <!-- Bucket excavating bank -->
+    <path d="M-20 60 L-70 100 L-40 120 Z" fill="#1c1917" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+
+  <!-- Badge -->
+  <g transform="translate(40, 40)">
+    <rect width="280" height="50" rx="8" fill="#0c0a09" fill-opacity="0.85" stroke="#f59e0b" stroke-width="2"/>
+    <text x="16" y="24" fill="#fbbf24" font-family="'Oswald', sans-serif" font-weight="700" font-size="14" letter-spacing="1">POND EXCAVATION &amp; RETENTION</text>
+    <text x="16" y="40" fill="#a8a29e" font-family="sans-serif" font-weight="600" font-size="11">STORMWATER BASINS • FARM PONDS • CLEANOUTS</text>
+  </g>
+</svg>
