@@ -142,19 +142,19 @@ export default function HomePage() {
               return (
                 <div
                   key={service.id}
-                  className="group bg-stone-900/80 hover:bg-stone-900 border border-stone-800 hover:border-brand-500/50 rounded-xl overflow-hidden shadow-lg transition-all duration-300 flex flex-col justify-between"
+                  className="group bg-stone-900/80 hover:bg-stone-900 border border-stone-800 hover:border-brand-500/50 rounded-xl overflow-hidden shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
                 >
-                  <div>
+                  <div className="flex-1 flex flex-col">
                     {/* Image Header with Badge */}
-                    <div className="relative h-48 w-full overflow-hidden">
+                    <div className="relative h-48 w-full overflow-hidden bg-stone-950 flex-shrink-0">
                       <img
                         src={service.image}
                         alt={service.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/40 to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent" />
                       <div className="absolute top-3 right-3">
-                        <span className="text-[10px] font-bold uppercase tracking-wider bg-stone-950/80 backdrop-blur-md text-brand-400 border border-brand-500/30 px-2.5 py-1 rounded">
+                        <span className="text-[10px] font-bold uppercase tracking-wider bg-stone-950/85 backdrop-blur-md text-brand-400 border border-brand-500/30 px-2.5 py-1 rounded">
                           {service.badge}
                         </span>
                       </div>
@@ -164,13 +164,15 @@ export default function HomePage() {
                     </div>
 
                     {/* Card Body */}
-                    <div className="p-6 pt-8">
-                      <h3 className="font-heading font-bold text-xl text-white group-hover:text-brand-400 transition-colors leading-snug">
-                        {service.title}
-                      </h3>
-                      <p className="mt-2.5 text-stone-300 text-sm leading-relaxed font-medium">
-                        {service.shortDesc}
-                      </p>
+                    <div className="p-6 pt-8 flex-1 flex flex-col justify-between">
+                      <div>
+                        <h3 className="font-heading font-bold text-xl text-white group-hover:text-brand-400 transition-colors leading-snug">
+                          {service.title}
+                        </h3>
+                        <p className="mt-2.5 text-stone-300 text-sm leading-relaxed font-medium">
+                          {service.shortDesc}
+                        </p>
+                      </div>
 
                       <ul className="mt-4 space-y-1.5 text-xs text-stone-400 border-t border-stone-800/80 pt-3.5">
                         {service.bullets.slice(0, 2).map((bullet, bIdx) => (

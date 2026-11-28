@@ -41,10 +41,4 @@
     <rect x="95" y="50" width="35" height="25" rx="2" fill="#38bdf8" fill-opacity="0.3"/>
   </g>
 
-  <!-- Badge -->
-  <g transform="translate(40, 40)">
-    <rect width="280" height="50" rx="8" fill="#0c0a09" fill-opacity="0.85" stroke="#f59e0b" stroke-width="2"/>
-    <text x="16" y="24" fill="#fbbf24" font-family="'Oswald', sans-serif" font-weight="700" font-size="14" letter-spacing="1">COMMERCIAL &amp; RESIDENTIAL PADS</text>
-    <text x="16" y="40" fill="#a8a29e" font-family="sans-serif" font-weight="600" font-size="11">ENGINEERED GRADE • 100% COMPACTION PASS</text>
-  </g>
 </svg>

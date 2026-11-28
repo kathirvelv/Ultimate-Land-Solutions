@@ -98,11 +98,11 @@ export default function ServicesPage() {
           </div>
 
           {/* Fleet Grid with Quick Spec Metrics */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
             {FLEET.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden hover:border-brand-500/40 transition-all shadow-xl group flex flex-col md:flex-row"
+                className="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden hover:border-brand-500/40 transition-all shadow-xl group flex flex-col md:flex-row h-full"
               >
                 {/* Equipment Image & Category Badge */}
                 <div className="relative md:w-5/12 h-64 md:h-auto overflow-hidden">
@@ -171,14 +171,14 @@ export default function ServicesPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
             {SERVICES.map((service) => {
               const IconComp = serviceIcons[service.id] || Compass;
               return (
                 <div
                   id={service.id}
                   key={service.id}
-                  className="bg-stone-950 rounded-2xl border border-stone-800 overflow-hidden p-6 sm:p-8 hover:border-brand-500/50 transition-all shadow-lg flex flex-col justify-between"
+                  className="bg-stone-950 rounded-2xl border border-stone-800 overflow-hidden p-6 sm:p-8 hover:border-brand-500/50 transition-all shadow-lg flex flex-col justify-between h-full"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
